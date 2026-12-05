@@ -71,7 +71,7 @@ extern touchscreen_usb_plugin_data_t g_touchscreen_usb_pulgin;
 *****************************************************************************/
 struct fts_ts_data *fts_data;
 static bool delay_gesture = false;
-static bool g_regulator_status;
+#static bool g_regulator_status;
 
 #if LCT_TP_USB_PLUGIN
 void fts_ts_usb_event_callback(void)
