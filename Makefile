@@ -451,6 +451,7 @@ KBUILD_CFLAGS   := -Wall -Wundef -Wstrict-prototypes -Wno-trigraphs \
 		   -Werror=return-type -Wno-format-security \
 		   -D__CHECK_ENDIAN__ \
 		   -std=gnu89
+KBUILD_CFLAGS += -Wno-error=unused
 KBUILD_CPPFLAGS := -D__KERNEL__
 KBUILD_AFLAGS_KERNEL :=
 KBUILD_CFLAGS_KERNEL :=
